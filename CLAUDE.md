@@ -28,7 +28,7 @@ npm run format:check # prettier check
 
 ## Code style
 
-- Brand name "vitonomi" is always lowercase, even at sentence start
+- Brand name is "vitonomi" (lowercase) in running text; "Vitonomi" is fine at sentence start
 - Mobile-first responsive design
 - Semantic HTML, accessible markup
 - Named exports over default exports
